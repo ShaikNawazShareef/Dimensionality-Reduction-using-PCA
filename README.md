@@ -84,12 +84,6 @@ Dimensionality-Reduction-using-PCA/
 └── requirements.txt
 ```
 
-## 📚 Understanding PCA
-
-Principal Component Analysis (PCA) is an
-unsupervised machine learning technique
-used for dimensionality reduction.
-
 ### Benefits of PCA
 - Reduces the number of features.
 - Removes redundant information.
