@@ -94,7 +94,6 @@ Dimensionality-Reduction-using-PCA/
 - Image compression
 - Data visualization
 - Feature extraction
-- Noise reduction
 
 
 *Note: Update the filenames above to match your actual project files.*
